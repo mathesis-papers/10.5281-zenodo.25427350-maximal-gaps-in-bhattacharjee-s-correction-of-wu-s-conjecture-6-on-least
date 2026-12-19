@@ -1,0 +1,404 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{}
+\hypersetup{pdftitle={Maximal gaps in Bhattacharjee's correction of Wu's Conjecture 6 on least prime factors},pdfauthor={Haobo Ma and Wenlin Zhang},pdfsubject={OEIS A248802, Conjecture 6, CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Maximal gaps in Bhattacharjee's correction of\\ Wu's Conjecture 6 on least prime factors}
+\author{Haobo Ma$^{1}$ \qquad Wenlin Zhang$^{2,1}$\\[3pt]
+\small $^{1}$ChronoAI Pte Ltd, Singapore\\
+\small $^{2}$National University of Singapore, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+By Bhattacharjee's classification (2026, Theorem~9(6)), two congruences
+account for all counterexamples to Chai Wah Wu's Conjecture~6 on least
+prime factors (OEIS A248802, revision~37, line~22) \cite{bhattacharjee,oeis}.
+We prove that consecutive exceptions in Wu's parameter differ by at most
+$365$ and classify the $48$ gaps attaining this bound in each least period
+of $311\,865\,855$. We re-derive Bhattacharjee's two exceptional congruences
+by checking House's divisor rows with fourth powers \cite{house,bhattacharjee}.
+A direct count gives the relative density $12523/672403$ among admissible
+parameters, in agreement with Bhattacharjee's Proposition~3.
+\end{abstract}
+
+\section{Wu's prediction and the gap bound}\label{sec:domains}
+
+For $k\ge0$ put $N_k=2^{2^k+2}+3$ and let $a(k)$ be its least prime
+factor. Thus $N_k=4F_k-1$ for the Fermat number $F_k=2^{2^k}+1$.
+Wu's Conjecture~6 predicts $a(44n+10)=2383$ outside five domains.
+Bhattacharjee's correction determines when equality fails.
+We re-derive his exact minima from House's rows \cite{house,bhattacharjee}
+and show how the five domains constrain the spacing of failures.
+
+Wu gives five domains in his comment of 21 October 2019
+\cite[lines 17--22]{oeis}. All parameters are nonnegative integers.
+\[
+\begin{array}{ccl@{\qquad}l}
+ & k & \text{condition} & \text{predicted }a(k)\\
+\midrule
+ C_1 & 10m+2  & \text{all }m & 67\\
+ C_2 & 36m+16 & m\not\equiv1\pmod5 & 271\\
+ C_3 & 84m+22 & m\not\equiv0\pmod5 & 523\\
+ C_4 & 58m+26 & k\notin C_1\cup C_2\cup C_3 & 1399\\
+ C_5 & 138m+6 & m\not\equiv2\pmod5 & 1669
+\end{array}
+\]
+Wu writes, \textquotedblleft Conjecture 6: $a(44n+10)=2383$ for $n\ge0$ and when it is
+not covered by Conjectures 1--5.\textquotedblright\ Call $n$ \emph{admissible} if
+$44n+10$ lies in none of these five domains. An admissible $n$ with $a(44n+10)\ne2383$ is an \emph{exception}.
+
+\begin{theorem}\label{thm:rule}
+For every admissible $n$,
+\[
+a(44n+10)=
+\begin{cases}
+1759 & n\equiv6\pmod{73},\\
+2203 & n\not\equiv6\pmod{73}\ \text{and}\ n\equiv135\pmod{183},\\
+2383 & \text{otherwise}.
+\end{cases}
+\]
+The first exception is $n=79$. Consecutive exceptions differ by at most $365$, with exactly $48$ gaps of length $365$ per least period of $311\,865\,855$ in $n$.
+\end{theorem}
+
+The formula follows from Bhattacharjee's classification, which gives
+$a(3486)=1759$ and $a(5950)=2203$ \cite[Theorems~5, 7 and~9(6)]{bhattacharjee}.
+Anaxia Research also proves both values \cite{anaxia}.
+Our contribution is the sharp spacing bound and the classification of equality.
+At $n=6357$ both primes divide $N_{44n+10}$, so the first case takes precedence.
+
+\paragraph{A direct counterexample.}
+House's divisibility table \cite{house} gives $1759\mid N_{274+292j}$.
+Taking $j=11$ gives $3486=44\cdot79+10$. Its residues modulo
+$(10,36,84,58,138)$ are $(6,30,42,6,36)$. Each differs from the
+corresponding offset in Section~\ref{sec:domains}, so $79$ is admissible.
+For completeness, repeated squaring gives
+\[
+ 2^{292}\equiv1,\quad 2^{274}\equiv718\pmod{879},
+ \qquad 2^{879}\equiv1,\quad 2^{720}\equiv-3\pmod{1759}.
+\]
+Thus $2^{3486}+2\equiv720\pmod{879}$ and $1759\mid N_{3486}$.
+Already $a(3486)\le1759<2383$ disproves the conjecture.
+
+\section{From divisibility to the least factor}
+
+House \cite{house} reduced the exponent modulo $p-1$ to tabulate prime
+divisors of $N_k$. We check the rows of \cite[Theorem~5 and Table~1]{bhattacharjee} by iterating fourth powers
+directly modulo $p$.
+
+\begin{lemma}\label{lem:rows}
+For even $k\ge2$ the prime divisors of $N_k$ up to $2383$ are exactly
+the entries $p$ for which $k\equiv r\pmod d$ in the following table.
+\[
+\begin{array}{r|rrrrrrrrrr}
+p&67&271&523&1399&1621&1669&1759&2203&2251&2383\\
+\midrule
+r&2&16&22&26&16&6&274&94&68&10\\
+d&10&36&84&58&108&138&292&366&100&44
+\end{array}
+\]
+\end{lemma}
+\begin{proof}
+Since $N_k$ is odd, it suffices to test odd primes. For each such $p$,
+let $x_k=2^{2^k}\bmod p$. Then $x_2=16\bmod p$, $x_{k+2}\equiv x_k^4\pmod p$
+and $p\mid N_k$ exactly when $4x_k+3\equiv0\pmod p$.
+The following finite calculation gives the table. Use trial division up to
+$\lfloor\sqrt p\rfloor$ to select the primes.
+\begin{quote}\small
+For each odd prime $p\le2383$, start with $k=2$, $x=16\bmod p$ and empty
+lists of states and hits. While $x$ is new, record it and its index,
+append $k$ to the hits if $p\mid4x+3$, then replace
+$(k,x)$ by $(k+2,x^4\bmod p)$.
+\end{quote}
+There are at most $p$ distinct states per prime. From the first repetition
+the states recur in the same order, so this test includes the whole initial
+segment and a full cycle. In every case with a hit, the repeated state
+has first index $2$ and there is a single hit $r$ before repetition.
+Subtracting $2$ from the repetition index gives $d$. These checks and the
+table are reproduced by \texttt{verify.rs} in the source archive.
+\end{proof}
+
+\begin{proof}[Proof of the formula in Theorem~\ref{thm:rule}]
+For the union of $C_1,\ldots,C_5$ we may ignore the extra conditions.
+Indeed, the omitted cases $m\equiv 1,0,2\pmod5$ in $C_2,C_3,C_5$,
+respectively, all give $k\equiv2\pmod{10}$, hence lie in $C_1$.
+The indices omitted from $C_4$ already lie in the first three domains.
+
+For $k=44n+10\equiv2\pmod4$, the rows for $271,1621,2251$ are impossible.
+The $2383$ row always applies. For each remaining row solve
+$44n\equiv r-10\pmod d$ by dividing through by $\gcd(44,d)$ and
+inverting the resulting coefficient. This gives
+\[
+\begin{array}{r|rrrrrr}
+p & 67 & 523 & 1399 & 1669 & 1759 & 2203\\
+\midrule
+\text{residue of }n &3&6&3&25&6&135\\
+\text{modulus}&5&21&29&69&73&183
+\end{array}
+\]
+For instance, $11n\equiv66\pmod{73}$ gives $n\equiv6\pmod{73}$,
+and $22n\equiv42\pmod{183}$ gives $n\equiv135\pmod{183}$ since
+$22\cdot25\equiv1\pmod{183}$. The first four columns describe exactly
+the inadmissible parameters. Among the remaining divisors the smallest
+one gives the formula. Below $79$ the only candidate is $6$, excluded
+by the $523$ column. The direct counterexample gives admissibility at $79$.
+
+\end{proof}
+
+\section{All gaps of maximum length}
+
+\begin{proof}[Proof of the sharp gap in Theorem~\ref{thm:rule}]
+Every block of $365$ consecutive integers contains five successive terms
+of $6+73j$. Since $73$ is coprime to each of $5,21,29,69$, and each
+modulus is at least five, a forbidden residue strikes at most one of
+these five terms. At least one term survives.
+
+For equality put $b=5\,763\,867$. Both $b$ and $b+365$ are $6$ modulo $73$.
+Their residues modulo $(5,21,29,69)$ are $(2,18,1,21)$ and $(2,5,18,41)$,
+respectively, so both are admissible. The four interior candidates from
+this progression are excluded as follows.
+\[
+\begin{array}{c|rrrr}
+\text{offset from }b&73&146&219&292\\
+\midrule
+\text{forbidden residue}&25\bmod69&3\bmod5&6\bmod21&3\bmod29
+\end{array}
+\]
+As $b\equiv99\pmod{183}$, the other progression contributes only
+offsets $36$ and $219$. The former gives $3$ modulo $5$ and the latter
+has already been excluded. Thus the gap is exactly $365$.
+\end{proof}
+
+\begin{proof}[Classification and least period in Theorem~\ref{thm:rule}]
+The six congruences have common period
+\[
+P=\operatorname{lcm}(5,21,29,69,73,183)=311\,865\,855.
+\]
+The exceptions and hence the starts of their maximum gaps repeat modulo $P$.
+Suppose $x$ starts a gap of length $365$. Unless $x\equiv6\pmod{73}$,
+the open interval $(x,x+365)$ contains five successive candidates from
+that class, one of which must survive. Thus both endpoints lie in this
+class. Each of the four interior candidates $x+73i$, $1\le i\le4$, must
+be excluded by a different modulus.
+
+For $(d,r_d)=(5,3),(21,6),(29,3),(69,25)$ let $i_d$ be the position
+struck by $r_d\bmod d$. Let $t$ be the first positive offset for which
+$x+t\equiv135\pmod{183}$. Then $1\le t\le183$, and
+\[
+ x\equiv6\pmod{73},\qquad
+ x\equiv r_d-73i_d\pmod d,\qquad x\equiv135-t\pmod{183}.
+\]
+The only shared prime among these moduli is $3$, to the first power.
+By the Chinese remainder theorem a permutation $(i_5,i_{21},i_{29},i_{69})$
+and $t$ give a unique $x\bmod P$ precisely when
+\[
+ i_{69}-i_{21}\equiv1\pmod3,\qquad t\equiv i_{21}\pmod3.
+\]
+Both endpoints then survive since no $i_d$ can equal $0$ or $5$ modulo
+$d$ and $73$ is invertible modulo $d$.
+
+It remains to exclude the other progression inside the gap. An offset $s$
+is forbidden exactly when $s\equiv73i_d\pmod d$ for some $d$.
+For each permutation below, take $t=1,\ldots,183$ congruent to $i_{21}$
+modulo $3$. Retain $t$ if this test holds for $s=t$ and also for $s=t+183$
+when $t+183<365$. These are all the interior offsets from that progression.
+\[
+\begin{array}{cl@{\qquad}cl}
+(i_d)&t&(i_d)&t\\
+\midrule
+1243&20,68,89,125,167,173&3142&31,79,109,136\\
+1324&30,78,108,135,183&3412&4,61,64,109,166\\
+1432&40,88,145&4132&7,16,37,94,142\\
+2314&6,15,36,93,141&4213&44,47,104,122,131,152,182\\
+2341&36,51,93,141&4321&9,57,114,162
+\end{array}
+\]
+Here $1243$ denotes $(1,2,4,3)$, and similarly for the other rows.
+Each start determines its permutation and $t$, so the table gives exactly
+$48$ starts. The archive includes \texttt{gaps.py} to reproduce the table.
+
+If the starts had a smaller least period $Q$, then $Q\mid P$ by division
+with remainder, and $P/Q$ would divide $48$. Since $\gcd(P,48)=3$,
+we would have $Q=P/3$. Translation by $P/3$ changes $x$ modulo $21$
+by a nonzero multiple of $7$. Thus the two positions $i_{21}$ would
+be distinct but congruent modulo $7$, impossible in $\{1,2,3,4\}$.
+Every period of the exceptions is a period of these starts, so both least
+periods equal $P$.
+\end{proof}
+
+\section{Relative frequency}
+\begin{corollary}\label{cor:density}
+The exceptions have relative density $12523/672403$ among admissible $n$.
+\end{corollary}
+\begin{proof}
+The proportion up to $X$ tends to the ratio of counts in one common
+period, since the final partial period adds a bounded error. By the Chinese
+remainder theorem the factors from $5$ and $29$ cancel, and $n\equiv6\pmod{73}$
+accounts for $1/73$ of admissible parameters.
+
+The remaining moduli $21,69,183$ share a factor of $3$. For each fixed
+$n\bmod3$ there are $7\cdot23$ choices modulo $7$ and $23$. When
+$n\equiv0\pmod3$, excluding $6\bmod21$ leaves $6\cdot23=138$ choices.
+When $n\equiv1\pmod3$, excluding $25\bmod69$ leaves $7\cdot22=154$.
+When $n\equiv2\pmod3$, all $161$ remain. The class $135\bmod183$
+requires the first case and one residue modulo $61$. Counting it only
+outside the first exception gives
+\[
+ \frac1{73}+\frac{72}{73}\frac{138}{(138+154+161)\cdot61}
+ =\frac{12523}{672403}.\qedhere
+\]
+\end{proof}
+
+This also follows from Bhattacharjee \cite[Proposition~3]{bhattacharjee}.
+The admissible parameters have density
+\[
+(4/5)(28/29)(453/483)=2416/3335.
+\]
+All indices with minimum $2383$ lie on $44n+10$ by Lemma~\ref{lem:rows}
+and their parameters are admissible. Hence the unconditional density in
+$k$ gives the same exception fraction in the admissible set,
+\[
+ 1-44\,\frac{527904}{32671661}\bigg/\frac{2416}{3335}
+ =\frac{12523}{672403}.
+\]
+
+\section{The remaining conjectures}
+
+\begin{corollary}[Wu's Conjectures 1--4]
+The first four predictions in the table in Section~\ref{sec:domains} hold on their stated domains.
+\end{corollary}
+Bhattacharjee proved Conjectures~2 and~3
+\cite[Theorems~6 and~9(2),(3)]{bhattacharjee}.
+The Anaxia Research Lean source of 8 December 2026 formalizes
+Conjectures~1--4 \cite{anaxia}.
+\begin{proof}
+Lemma~\ref{lem:rows} gives no prime below $67$. The $271$ and $523$ rows
+are incompatible modulo $12$, so only $67$ can interfere with either.
+Substituting $36m+16$ and $84m+22$ into $k\equiv2\pmod{10}$
+gives $m\equiv1$ and $m\equiv0\pmod5$, respectively, just the excluded
+classes. On the $1399$ row the only smaller candidates are $67,271,523$.
+Their union is precisely $C_1\cup C_2\cup C_3$.
+\end{proof}
+This recovers \href{https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_248802_conjecture_0.lean#L223}{Conjecture~1} and
+\href{https://github.com/google-deepmind/alphaproof-nexus-results/blob/0647711a71183c1ea492ad60860776617ce1ea88/APNOutputs/OEIS/oeis_248802_conjecture_4.lean#L841}{Conjecture~4}
+proved as \texttt{target\_theorem\_0} in the respective AlphaProof Nexus files
+\cite[lines 24, 27--29]{oeis}, \cite[Appendix A, pp.~14, 22]{adam}, \cite{tsoukalas}.
+
+\begin{corollary}[Mariscal Fern\'andez's correction of Conjecture 5]
+On $k=138m+6$ the least factor is $67$ if $m\equiv2\pmod5$.
+Otherwise it is $1399$ if $m\equiv22\pmod{29}$ and $1669$ elsewhere.
+\end{corollary}
+\begin{proof}
+The rows for $271,523,1621$ are incompatible modulo $6$.
+The congruences $138m+6\equiv2\pmod{10}$ and $138m+6\equiv26\pmod{58}$
+give the two tests in order. In particular $m=51$ gives the counterexample
+$a(7044)=1399$ of Mariscal Fern\'andez \cite{mar}.
+\end{proof}
+
+\begin{corollary}[Wu's Conjecture 7 and the progression $100m+68$]
+For $k=100m+68$ take the first applicable row.
+\[
+\begin{array}{cl}
+a(k)&\text{condition}\\
+\midrule
+271 & m\equiv2\pmod9\\
+1399 & m\equiv28\pmod{29}\\
+1669 & m\equiv67\pmod{69}\\
+2203 & m\equiv143\pmod{183}\\
+2251 & \text{always}
+\end{array}
+\]
+In particular, $a(300n+68)$ is $2251$ for $n\not\equiv19\pmod{29}$
+as Wu conjectured \cite[line 25]{oeis}, and $1399$ on the excluded class.
+\end{corollary}
+Bhattacharjee proved Wu's case \cite[Theorems~6 and~9(7)]{bhattacharjee}.
+The classification on $100m+68$ follows from his Theorem~5.
+Anaxia Research formalizes Wu's case \cite{anaxia}.
+\begin{proof}
+The $2251$ row applies throughout. Modulo $10$ we exclude $67$, and
+modulo $4$ we exclude $523$ and $1759$. Every index on the $1621$ row
+already belongs to the $271$ row since $36\mid108$ and both offsets are $16$.
+For the four remaining smaller primes, substitution and cancellation give
+\[
+\begin{aligned}
+25m&\equiv-13\pmod9,&50m&\equiv-21\pmod{29},\\
+50m&\equiv-31\pmod{69},&50m&\equiv13\pmod{183}.
+\end{aligned}
+\]
+Each coefficient is invertible and substitution verifies the displayed residues.
+Putting $m=3n$ leaves just $3n\equiv28\pmod{29}$, or $n\equiv19\pmod{29}$.
+\end{proof}
+
+\begin{corollary}[Fermat factors]\label{cor:fermat}
+No prime dividing two distinct $N_k$ divides any Fermat number.
+In particular the disjointness assertion in \cite[line 5]{oeis} holds
+for all even $k\ge2$ with $a(k)\le2383$.
+\end{corollary}
+\begin{proof}
+If a prime $p$ divides $N_k$ and $N_l$ with $k<l$, it is odd and
+$x_k\equiv x_l\pmod p$. Repeated squaring propagates this equality,
+so the sequence from $x_k$ repeats. If $p\mid F_j$, then $x_{j+1}\equiv1$
+and all subsequent terms equal $1$ modulo $p$. Thus $x_k\equiv1$,
+forcing $p\mid7$. But $2$ has order $3$ modulo $7$, whereas a divisor
+of $F_j$ has order of $2$ dividing $2^{j+1}$. Every row of Lemma~\ref{lem:rows}
+recurs, proving the stated application.
+\end{proof}
+
+\paragraph{Verification.}
+The \href{https://github.com/the-omega-institute/trureturing/blob/2d36357927d1d19934b649ad58ed6e28bddf58e2/D5/S3/Arith/Primes/WuA248802ConjectureSixRefutation.lean}{Lean source}
+defines the five domains and proves the negation of \texttt{claim} in the theorem \texttt{result}
+using $n=79$ and the bound $a(3486)\le1759$. The
+\href{https://github.com/anaxia-research/a248802-least-prime-factors/blob/b6cd80c1b1795b687072cd9dd298276cd59162ed/A248802/Main.lean#L138-L170}{Anaxia Research Lean source}
+gives both exact counterexamples and the sufficiency of the six exclusions.
+Lemma~\ref{lem:rows} gives the finite calculation for all minima. The spacing
+and density follow by counting residue classes, and Corollary~\ref{cor:fermat} uses repeated squaring.
+
+\begin{thebibliography}{9}
+\small\setlength{\itemsep}{2pt}
+\bibitem{oeis}
+C.~W. Wu, comments of 21 October 2019 and 13 July 2026 in
+A.~Wesolowski, \href{https://github.com/oeis/oeisdata/blob/2bafebc3c27a4bc629b56b124ed2b4407b85e6ad/seq/A248/A248802.seq#L6-L25}{OEIS A248802},
+\emph{Smallest prime factor of $2^{2^n+2}+3$}, revision~37 (19 August 2026).
+\bibitem{house}
+M.~House, \href{https://mathoverflow.net/a/485834}{Answer to
+\emph{OEIS sequence A248802}}, MathOverflow, 12 January 2025,
+and linked \href{https://pastebin.com/NGBCq27c}{table of congruences}, lines 1--29.
+\bibitem{adam}
+T.~Adamczewski, \emph{OEIS Open: How many conjectures can language models
+turn into theorems?} \href{https://arxiv.org/abs/2608.11941v2}{arXiv:2608.11941v2} (2026).
+\bibitem{tsoukalas}
+G.~Tsoukalas et al., \emph{Advancing Mathematics Research with AI-Driven
+Formal Proof Search}, \href{https://arxiv.org/abs/2605.22763v2}{arXiv:2605.22763v2} (2026).
+\bibitem{anaxia}
+Anaxia Research, \href{https://github.com/anaxia-research/a248802-least-prime-factors/blob/b6cd80c1b1795b687072cd9dd298276cd59162ed/A248802/Main.lean}{\texttt{A248802/Main.lean}},
+8 December 2026.
+\bibitem{mar}
+D.~Mariscal Fern\'andez, \emph{Counterexamples to Selected Publicly Stated
+Mathematical Conjectures: Exact Certificates in Number Theory and Combinatorics},
+v1.2 (30 November 2026), pp.~13--14 and \texttt{certificate\_a248802\_full.py}.
+\href{https://doi.org/10.5281/zenodo.24672603}{doi:10.5281/zenodo.24672603}.
+\bibitem{bhattacharjee}
+D.~Bhattacharjee, \emph{Proof of a Progression Law for the Least Prime
+Factors of Fermat-Type Numbers}, \href{https://doi.org/10.20944/preprints202612.0981.v2}{v2, Preprints.org, 10 December 2026}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

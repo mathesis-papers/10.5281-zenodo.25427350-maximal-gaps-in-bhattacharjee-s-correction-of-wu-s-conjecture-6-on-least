@@ -1,0 +1,263 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:wu-a248802-conjecture-six-refutation:4:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "2d36357927d1d19934b649ad58ed6e28bddf58e2",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2d36357927d1d19934b649ad58ed6e28bddf58e2/D5/S3/Arith/Primes/WuA248802ConjectureSixRefutation.lean"
+      },
+      "lineage": "collected:wu-a248802-conjecture-six-refutation:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "wu-a248802-conjecture-six-refutation",
+      "scope": "in_scope",
+      "statement": "For every admissible $n$,\n\\[\na(44n+10)=\n\\begin{cases}\n1759 & n\\equiv6\\pmod{73},\\\\\n2203 & n\\not\\equiv6\\pmod{73}\\ \\text{and}\\ n\\equiv135\\pmod{183},\\\\\n2383 & \\text{otherwise}.\n\\end{cases}\n\\]\nThe first exception is $n=79$. Consecutive exceptions differ by at most $365$, with exactly $48$ gaps of length $365$ per least period of $311\\,865\\,855$ in $n$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Maximal gaps in Bhattacharjee's correction of Wu's Conjecture 6 on least prime factors",
+      "toolchain": null,
+      "version": 4,
+      "work": "wu-a248802-conjecture-six-refutation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:wu-a248802-conjecture-six-refutation:4:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "2d36357927d1d19934b649ad58ed6e28bddf58e2",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2d36357927d1d19934b649ad58ed6e28bddf58e2/D5/S3/Arith/Primes/WuA248802ConjectureSixRefutation.lean"
+      },
+      "lineage": "collected:wu-a248802-conjecture-six-refutation:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "wu-a248802-conjecture-six-refutation",
+      "scope": "in_scope",
+      "statement": "For even $k\\ge2$ the prime divisors of $N_k$ up to $2383$ are exactly\nthe entries $p$ for which $k\\equiv r\\pmod d$ in the following table.\n\\[\n\\begin{array}{r|rrrrrrrrrr}\np&67&271&523&1399&1621&1669&1759&2203&2251&2383\\\\\n\\midrule\nr&2&16&22&26&16&6&274&94&68&10\\\\\nd&10&36&84&58&108&138&292&366&100&44\n\\end{array}\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Maximal gaps in Bhattacharjee's correction of Wu's Conjecture 6 on least prime factors",
+      "toolchain": null,
+      "version": 4,
+      "work": "wu-a248802-conjecture-six-refutation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:wu-a248802-conjecture-six-refutation:4:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "2d36357927d1d19934b649ad58ed6e28bddf58e2",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2d36357927d1d19934b649ad58ed6e28bddf58e2/D5/S3/Arith/Primes/WuA248802ConjectureSixRefutation.lean"
+      },
+      "lineage": "collected:wu-a248802-conjecture-six-refutation:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "wu-a248802-conjecture-six-refutation",
+      "scope": "in_scope",
+      "statement": "The exceptions have relative density $12523/672403$ among admissible $n$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Maximal gaps in Bhattacharjee's correction of Wu's Conjecture 6 on least prime factors",
+      "toolchain": null,
+      "version": 4,
+      "work": "wu-a248802-conjecture-six-refutation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:wu-a248802-conjecture-six-refutation:4:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "2d36357927d1d19934b649ad58ed6e28bddf58e2",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2d36357927d1d19934b649ad58ed6e28bddf58e2/D5/S3/Arith/Primes/WuA248802ConjectureSixRefutation.lean"
+      },
+      "lineage": "collected:wu-a248802-conjecture-six-refutation:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "wu-a248802-conjecture-six-refutation",
+      "scope": "in_scope",
+      "statement": "The first four predictions in the table in Section~\\ref{sec:domains} hold on their stated domains.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Maximal gaps in Bhattacharjee's correction of Wu's Conjecture 6 on least prime factors",
+      "toolchain": null,
+      "version": 4,
+      "work": "wu-a248802-conjecture-six-refutation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:wu-a248802-conjecture-six-refutation:4:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "2d36357927d1d19934b649ad58ed6e28bddf58e2",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2d36357927d1d19934b649ad58ed6e28bddf58e2/D5/S3/Arith/Primes/WuA248802ConjectureSixRefutation.lean"
+      },
+      "lineage": "collected:wu-a248802-conjecture-six-refutation:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "wu-a248802-conjecture-six-refutation",
+      "scope": "in_scope",
+      "statement": "On $k=138m+6$ the least factor is $67$ if $m\\equiv2\\pmod5$.\nOtherwise it is $1399$ if $m\\equiv22\\pmod{29}$ and $1669$ elsewhere.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Maximal gaps in Bhattacharjee's correction of Wu's Conjecture 6 on least prime factors",
+      "toolchain": null,
+      "version": 4,
+      "work": "wu-a248802-conjecture-six-refutation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:wu-a248802-conjecture-six-refutation:4:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "2d36357927d1d19934b649ad58ed6e28bddf58e2",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2d36357927d1d19934b649ad58ed6e28bddf58e2/D5/S3/Arith/Primes/WuA248802ConjectureSixRefutation.lean"
+      },
+      "lineage": "collected:wu-a248802-conjecture-six-refutation:s6",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "wu-a248802-conjecture-six-refutation",
+      "scope": "in_scope",
+      "statement": "For $k=100m+68$ take the first applicable row.\n\\[\n\\begin{array}{cl}\na(k)&\\text{condition}\\\\\n\\midrule\n271 & m\\equiv2\\pmod9\\\\\n1399 & m\\equiv28\\pmod{29}\\\\\n1669 & m\\equiv67\\pmod{69}\\\\\n2203 & m\\equiv143\\pmod{183}\\\\\n2251 & \\text{always}\n\\end{array}\n\\]\nIn particular, $a(300n+68)$ is $2251$ for $n\\not\\equiv19\\pmod{29}$\nas Wu conjectured \\cite[line 25]{oeis}, and $1399$ on the excluded class.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Maximal gaps in Bhattacharjee's correction of Wu's Conjecture 6 on least prime factors",
+      "toolchain": null,
+      "version": 4,
+      "work": "wu-a248802-conjecture-six-refutation"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s7",
+      "contributor": null,
+      "identity": "collected:wu-a248802-conjecture-six-refutation:4:s7",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "2d36357927d1d19934b649ad58ed6e28bddf58e2",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/2d36357927d1d19934b649ad58ed6e28bddf58e2/D5/S3/Arith/Primes/WuA248802ConjectureSixRefutation.lean"
+      },
+      "lineage": "collected:wu-a248802-conjecture-six-refutation:s7",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "wu-a248802-conjecture-six-refutation",
+      "scope": "in_scope",
+      "statement": "No prime dividing two distinct $N_k$ divides any Fermat number.\nIn particular the disjointness assertion in \\cite[line 5]{oeis} holds\nfor all even $k\\ge2$ with $a(k)\\le2383$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Maximal gaps in Bhattacharjee's correction of Wu's Conjecture 6 on least prime factors",
+      "toolchain": null,
+      "version": 4,
+      "work": "wu-a248802-conjecture-six-refutation"
+    }
+  ]
+}

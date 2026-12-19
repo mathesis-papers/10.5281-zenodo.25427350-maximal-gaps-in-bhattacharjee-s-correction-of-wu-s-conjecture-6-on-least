@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Maximal gaps in Bhattacharjee's correction of Wu's Conjecture 6 on least prime factors"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-19"
+version: "4"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/wu-a248802-conjecture-six-refutation?version=4"
+license: "CC-BY-4.0"

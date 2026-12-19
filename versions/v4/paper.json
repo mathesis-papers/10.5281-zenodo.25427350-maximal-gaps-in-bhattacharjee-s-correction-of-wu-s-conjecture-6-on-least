@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 78047,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "7957c6a24ec3b8ded5c377b47ebdc0cd49c38520200953aec05354c0ffc421ad",
+      "sha256": "7957c6a24ec3b8ded5c377b47ebdc0cd49c38520200953aec05354c0ffc421ad"
+    },
+    "source": {
+      "bytes": 12931,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "4d811f3acbbd150e2b6a29c75a7772e699262ccd4e422bf49ffc242a8d01d503",
+      "sha256": "4d811f3acbbd150e2b6a29c75a7772e699262ccd4e422bf49ffc242a8d01d503"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "By Bhattacharjee's classification (2026, Theorem 9(6)), two congruences account for all counterexamples to Chai Wah Wu's Conjecture 6 on least prime factors (OEIS A248802, revision 37, line 22). We prove that consecutive exceptions in Wu's parameter differ by at most 365 and classify the 48 gaps attaining this bound in each least period of 311865855. We re-derive Bhattacharjee's two exceptional congruences by checking House's divisor rows with fourth powers. A direct count gives the relative density 12523/672403 among admissible parameters, in agreement with Bhattacharjee's Proposition 3.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 4,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "2d36357927d1d19934b649ad58ed6e28bddf58e2",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/2d36357927d1d19934b649ad58ed6e28bddf58e2/D5/S3/Arith/Primes/WuA248802ConjectureSixRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 78047,
+      "sha256": "7957c6a24ec3b8ded5c377b47ebdc0cd49c38520200953aec05354c0ffc421ad",
+      "url": "/api/v1/collected-papers/wu-a248802-conjecture-six-refutation/files/pdf?version=4"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T19:23:05.526217410Z",
+    "record": "wu-a248802-conjecture-six-refutation",
+    "repository_name": "10.5281-zenodo.25427350-maximal-gaps-in-bhattacharjee-s-correction-of-wu-s-conjecture-6-on-least",
+    "source": {
+      "bytes": 12931,
+      "sha256": "4d811f3acbbd150e2b6a29c75a7772e699262ccd4e422bf49ffc242a8d01d503",
+      "url": "/api/v1/collected-papers/wu-a248802-conjecture-six-refutation/files/source?version=4"
+    },
+    "title": "Maximal gaps in Bhattacharjee's correction of Wu's Conjecture 6 on least prime factors",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T19:23:05.526217410Z",
+        "revision": "4",
+        "version": 4,
+        "version_label": null
+      }
+    ],
+    "work": "wu-a248802-conjecture-six-refutation"
+  }
+}
